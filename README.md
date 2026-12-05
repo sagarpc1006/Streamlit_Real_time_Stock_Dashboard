@@ -11,7 +11,14 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Choose a ticker, chart interval, and history period in the sidebar. Intraday data may be delayed.
+## Use the dashboard
+
+1. Enter a ticker symbol in the sidebar, such as `AAPL` or `MSFT`.
+2. Select a chart interval and matching history period. Available choices depend on the interval.
+3. Choose how often the dashboard refreshes: every 15, 30, 60, or 120 seconds.
+4. Review the latest price, change since the prior bar, latest bar volume, and last checked time above the price chart.
+
+Data is provided by Yahoo Finance. Intraday quotes may be delayed, and the dashboard can only refresh as quickly as new data is available.
 
 ## Live Link
 
