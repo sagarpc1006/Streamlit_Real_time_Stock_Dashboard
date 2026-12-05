@@ -20,6 +20,6 @@ streamlit run app.py
 
 Data is provided by Yahoo Finance. Intraday quotes may be delayed, and the dashboard can only refresh as quickly as new data is available.
 
-## Live Link
+## Live Demo
 
-Add the deployed app URL here.
+Link : https://sagar-yadav-real-time-stock-dashboard.streamlit.app/
